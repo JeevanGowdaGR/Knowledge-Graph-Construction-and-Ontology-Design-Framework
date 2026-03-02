@@ -29,27 +29,27 @@ The framework enables semantic modeling of interconnected entities, automated ev
 ---
 
 ## Project Structure
+```
 | Folder/File | Description |
-| --- | --- |
-| `knowledge-graph-ontology-framework/` | Root directory |
-| ├── `main.py` | Main execution script |
-| ├── `requirements.txt` | Dependencies list |
-| ├── `.env.example` | Environment variables template |
-| ├── `README.md` | Project overview |
-| ├── `mock/` | Sample JSON data files |
-| │   ├── `sample_1.json` |
-| │   └── `sample_2.json` |
-| │   └── `sample_3.json` |
-| └── `utils/` | Utility scripts |
-|     ├── `api_client.py` |
-|     ├── `cache_handler.py` |
-|     ├── `rdf_builder.py` |
-|     └── `graph_uploader.py` |
-| └── `tests/` | Test scripts |
-|     ├── `test_rdf_builder.py` |
-|     ├── `test_cache.py` |
-|     └── `test_integration.py`
-
+`knowledge-graph-ontology-framework/` | Root directory |
+├── `main.py` | Main execution script |
+├── `requirements.txt` | Dependencies list |
+├── `.env.example` | Environment variables template |
+├── `README.md` | Project overview |
+├── `mock/` | Sample JSON data files |
+│   ├── `sample_1.json` |
+│   └── `sample_2.json` |
+│   └── `sample_3.json` |
+└── `utils/` | Utility scripts |
+   ├── `api_client.py` |
+   ├── `cache_handler.py` |
+   ├── `rdf_builder.py` |
+   └── `graph_uploader.py` |
+└── `tests/` | Test scripts |
+   ├── `test_rdf_builder.py` |
+   ├── `test_cache.py` |
+   └── `test_integration.py`
+```
 ---
 
 ## Installation 
